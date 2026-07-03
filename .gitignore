@@ -1,0 +1,24 @@
+# Datasets
+*.csv
+HR_capstone_dataset.csv
+
+#Study guides
+*.md
+FUNCTION_GUIDE.md
+LIBRARY_GUIDE.md
+MODELING_GUIDE.md
+
+# Notebooks to ignore
+Exemplar_ Course 7 Salifort Motors project lab.ipynb
+Activity_ Course 7 Salifort Motors project lab-checkpoint.ipynb
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Models/Pickle files
+*.pkl
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
